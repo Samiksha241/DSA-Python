@@ -1,11 +1,11 @@
 arr = list(map(int , input("Enter elements of the array : ").split()))
 print("Unsorted array : ", arr)
-n = len(arr)
+n = len(arr) 
 for i in range(n-1):
     minIndex = i
-    for j in range(i+1, n):
+    for j in range(i+1,n):
         if arr[j] < arr[minIndex]:
             minIndex = j
-        if minIndex != i:
-            arr[i], arr[minIndex] = arr[minIndex] , arr[i]
-print("Sorted array   : ", arr)
+    arr[i], arr[minIndex] = arr[minIndex], arr[i]
+    print(arr)
+print("Sorted array : " , arr)
