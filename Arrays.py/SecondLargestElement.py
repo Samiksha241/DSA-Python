@@ -1,10 +1,10 @@
 class Solution():
     def SecondLargestElement(self , arr):
         LargestEle = arr[0]
-        SecondLargest = -1
+        SecondLargest = float('-inf')
         for i in range(1,len(arr)):
             if arr[i] == LargestEle:
-                continue
+                SecondLargest = LargestEle
             elif arr[i] > LargestEle:
                 SecondLargest = LargestEle
                 LargestEle = arr[i]
