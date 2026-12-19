@@ -1,5 +1,5 @@
 class Solution():
-    def Intersection(self, nums1, nums2):
+    def Union(self, nums1, nums2):
         temp = list()
         i = 0
         j = 0
@@ -31,5 +31,5 @@ class Solution():
 obj = Solution()
 nums1 = [1, 2, 2, 2, 3, 5 , 6 , 10]
 nums2 = [2, 3, 4 , 5 , 5 , 5 , 7 , 8, 9]
-ans = obj.Intersection(nums1, nums2)
+ans = obj.Union(nums1, nums2)
 print(ans)
