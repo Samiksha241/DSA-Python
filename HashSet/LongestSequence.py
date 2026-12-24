@@ -16,7 +16,7 @@ class Solution(object):
                 maxCount = count
         return maxCount
 obj = Solution()
-#nums = list(map(int,input("Enter the array elements : ").split()))
-ans = obj.longestConsecutive([1,0,1,2])
+nums = list(map(int,input("Enter the array elements : ").split()))
+ans = obj.longestConsecutive(nums)
 print(ans)
         
